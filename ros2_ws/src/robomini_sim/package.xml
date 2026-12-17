@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>robomini_sim</name>
+  <version>1.0.0</version>
+  <description>ROBOMINI 2027 视觉算法节点</description>
+  <maintainer email="robomini@example.com">robomini</maintainer>
+  <license>TODO</license>
+
+  <buildtool_depend>ament_python</buildtool_depend>
+
+  <!-- Python 依赖 -->
+  <depend>rclpy</depend>
+  <depend>sensor_msgs</depend>
+  <depend>cv_bridge</depend>
+  <depend>robomini_interfaces</depend>
+  <depend>python3-opencv</depend>
+  <depend>python3-numpy</depend>
+
+  <!-- 视觉相关（后续可能用到） -->
+  <depend>image_geometry</depend>
+  <depend>tf2_ros</depend>
+
+  <test_depend>ament_copyright</test_depend>
+  <test_depend>ament_flake8</test_depend>
+  <test_depend>ament_pep257</test_depend>
+  <test_depend>python3-pytest</test_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
